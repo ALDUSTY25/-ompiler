@@ -1,0 +1,17 @@
+func classify(x int) int {
+    r := -1
+    switch x {
+    case 1:
+        r = 100
+    case 2:
+        r = 200
+    case 3:
+        r = 300
+    default:
+        r = 0
+    }
+    return r
+}
+func main() int {
+    return classify(2)
+}

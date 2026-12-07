@@ -1,0 +1,11 @@
+func fact(n int) int {
+    r := 1
+    for n > 1 {
+        r = r * n
+        n = n - 1
+    }
+    return r
+}
+func main() int {
+    return fact(5)
+}

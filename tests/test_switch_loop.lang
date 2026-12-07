@@ -1,0 +1,17 @@
+func sum_even(n int) int {
+    s := 0
+    for i := 0; i < n; i = i + 1 {
+        switch i {
+        case 1:
+            continue
+        case 2:
+            s = s + 100
+        default:
+            s = s + i
+        }
+    }
+    return s
+}
+func main() int {
+    return sum_even(4)
+}
