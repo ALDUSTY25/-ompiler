@@ -1,0 +1,12 @@
+{
+  "name": "Ubuntu 22.04 Compiler",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu-22.04",
+  "postCreateCommand": "sudo apt update && sudo apt install -y flex bison build-essential gcc-mips-linux-gnu qemu-user-static graphviz",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-vscode.cpptools"
+      ]
+    }
+  }
+}
